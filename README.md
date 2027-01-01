@@ -182,7 +182,7 @@ We love contributions! Here's how you can help make Clipper File Server even bet
 
 ## 📜 License
 
-This project is licensed under the **ISC License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **ISC License**.
 
 ## 🙏 Acknowledgments
 
